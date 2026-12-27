@@ -1133,22 +1133,13 @@ PRODUCT_PACKAGES += \
     vendor.qti.imsrtpservice@3.0 \
     vendor.qti.imsrtpservice@3.1 \
     CACertService \
-    CneApp \
-    IWlanService \
     TimeService \
     com.xiaomi.ugd \
-    uimgbaservice \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     HotwordEnrollmentYGoogleHEXAGON_WIDEBAND \
     DeviceInfo \
-    ImsRcsService \
     PowerOffAlarm \
-    QCC \
-    QtiTelephonyService \
-    atfwd \
     WfdService \
-    dpmserviceapp \
-    ims \
     WfdCommon \
     tcmclient \
     uimgbalibrary \
