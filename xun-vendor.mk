@@ -542,7 +542,6 @@ PRODUCT_PACKAGES += \
     libvideoutils \
     libvmmem \
     qti.video.utils.videobufferlayout \
-    sns_client_example \
     libasphere \
     libdlbvol \
     libhwdap \
