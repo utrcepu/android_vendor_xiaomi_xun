@@ -17874,6 +17874,46 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libcamera2ndk_vendor",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libcamera2ndk_vendor.so",
+            ],
+            shared_libs: [
+                "libfmq",
+                "libhidlbase",
+                "libhardware",
+                "libnativewindow",
+                "liblog",
+                "libutils",
+                "libstagefright_foundation-v33",
+                "libcutils",
+                "libcamera_metadata",
+                "libmediandk",
+                "android.frameworks.cameraservice.device@2.0",
+                "android.frameworks.cameraservice.device@2.1",
+                "android.frameworks.cameraservice.common@2.0",
+                "android.frameworks.cameraservice.service@2.0",
+                "android.frameworks.cameraservice.service@2.1",
+                "android.frameworks.cameraservice.service@2.2",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "sensors.ssc",
     owner: "xiaomi",
     strip: {
@@ -17886,12 +17926,9 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libprotobuf-cpp-lite-3.9.1-vendorcompat",
-                "liblog",
                 "libsnsapi",
                 "libssc",
                 "libsnsdiaglog",
-                "libutils",
-                "libcutils",
                 "libsns_fastRPC_util",
                 "libsensorslog",
                 "libhardware",
@@ -17901,6 +17938,14 @@ cc_prebuilt_library_shared {
                 "android.hardware.sensors@2.0-ScopedWakelock",
                 "android.hardware.graphics.mapper@4.0",
                 "vendor.qti.hardware.display.mapper@4.0",
+                "libcamera2ndk_vendor",
+                "libcamera_metadata",
+                "libmediandk",
+                "libnativewindow",
+                "libutils",
+                "libui",
+                "libcutils",
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",

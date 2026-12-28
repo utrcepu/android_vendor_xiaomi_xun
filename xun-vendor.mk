@@ -919,6 +919,7 @@ PRODUCT_PACKAGES += \
     libxml2_vendor \
     libxtadapter \
     libdrmclearkeyplugin \
+    libcamera2ndk_vendor \
     sensors.ssc \
     libmisoundfx \
     vendor.display.color@1.0 \
