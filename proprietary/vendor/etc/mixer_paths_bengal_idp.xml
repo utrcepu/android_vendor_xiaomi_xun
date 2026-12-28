@@ -2818,8 +2818,14 @@
         <path name="headphones" />
     </path>
 
+    <!-- WCD937x / rx_macro_dlkm expose no RX0/RX1 FIR Coeff mixer controls;
+         keep path present so ResourceManager returns 0 cleanly without altering idle/speaker mode. -->
+    <path name="hifi-filter-coefficients">
+    </path>
+
     <path name="headphones-hifi-filter">
         <path name="headphones" />
+        <path name="hph-highquality-mode" />
     </path>
 
     <path name="hph-highquality-mode">
@@ -2921,6 +2927,7 @@
 
     <path name="speaker-and-headphones-hifi-filter">
         <path name="headphones" />
+        <path name="hph-highquality-mode" />
         <path name="speaker" />
     </path>
 
