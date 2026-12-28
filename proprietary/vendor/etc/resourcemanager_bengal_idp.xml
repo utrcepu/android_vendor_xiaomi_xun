@@ -606,7 +606,7 @@ should always be in sync with it -->
             <channels>2</channels>
             <fractional_sr>1</fractional_sr>
             <snd_device_name>headphones</snd_device_name>
-        <!--HIFI Filter Headphones-Uncomment this when param key hifi_filter is true
+            <!--HIFI Filter Headphones-->
             <usecase>
                 <name>PAL_STREAM_COMPRESSED</name>
                 <custom-config key="hifi-filter_custom_key">
@@ -625,7 +625,6 @@ should always be in sync with it -->
                     <snd_device_name>headphones-hifi-filter</snd_device_name>
                 </custom-config>
             </usecase>
-        -->
            <usecase>
                <name>PAL_STREAM_VOICE_CALL</name>
                <priority>1</priority>
@@ -646,7 +645,7 @@ should always be in sync with it -->
             <channels>2</channels>
             <fractional_sr>1</fractional_sr>
             <snd_device_name>headphones</snd_device_name>
-        <!--HIFI Filter Headphones-Uncomment this when param key hifi_filter is true
+            <!--HIFI Filter Headphones-->
             <usecase>
                 <name>PAL_STREAM_COMPRESSED</name>
                 <custom-config key="hifi-filter_custom_key">
@@ -665,7 +664,6 @@ should always be in sync with it -->
                     <snd_device_name>headphones-hifi-filter</snd_device_name>
                 </custom-config>
             </usecase>
-        -->
            <usecase>
                <name>PAL_STREAM_DEEP_BUFFER</name>
                <custom-config key="cs-mode">
